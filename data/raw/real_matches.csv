@@ -3133,3 +3133,7 @@ date,competition_id,season,home_team_id,home_team_name,away_team_id,away_team_na
 2026-11-29,SERIEA,2026-27,us_sassuolo_calcio,US Sassuolo Calcio,ssc_napoli,SSC Napoli,0,0
 2026-11-29,SERIEA,2026-27,as_roma,AS Roma,ac_monza,AC Monza,4,0
 2026-11-29,SERIEA,2026-27,como_1907,Como 1907,juventus_fc,Juventus FC,3,0
+2026-11-30,LALIGA,2026-27,rcd_espanyol_de_barcelona,RCD Espanyol de Barcelona,getafe_cf,Getafe CF,0,0
+2026-11-30,SERIEA,2026-27,us_lecce,US Lecce,atalanta_bc,Atalanta BC,1,2
+2026-11-30,SERIEA,2026-27,cagliari_calcio,Cagliari Calcio,ac_milan,AC Milan,0,1
+2026-12-01,PREMIER,2026-27,coventry_city_fc,Coventry City FC,ipswich_town_fc,Ipswich Town FC,2,0
