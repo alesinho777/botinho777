@@ -3137,3 +3137,13 @@ date,competition_id,season,home_team_id,home_team_name,away_team_id,away_team_na
 2026-11-30,SERIEA,2026-27,us_lecce,US Lecce,atalanta_bc,Atalanta BC,1,2
 2026-11-30,SERIEA,2026-27,cagliari_calcio,Cagliari Calcio,ac_milan,AC Milan,0,1
 2026-12-01,PREMIER,2026-27,coventry_city_fc,Coventry City FC,ipswich_town_fc,Ipswich Town FC,2,0
+2026-12-02,LALIGA,2026-27,real_sociedad_de_futbol,Real Sociedad de Fútbol,real_madrid_cf,Real Madrid CF,0,4
+2026-12-02,LALIGA,2026-27,fc_barcelona,FC Barcelona,club_atletico_de_madrid,Club Atlético de Madrid,2,1
+2026-12-02,PREMIER,2026-27,liverpool_fc,Liverpool FC,sunderland_afc,Sunderland AFC,2,1
+2026-12-02,PREMIER,2026-27,hull_city_afc,Hull City AFC,nottingham_forest_fc,Nottingham Forest FC,1,1
+2026-12-02,PREMIER,2026-27,chelsea_fc,Chelsea FC,crystal_palace_fc,Crystal Palace FC,2,1
+2026-12-02,PREMIER,2026-27,manchester_city_fc,Manchester City FC,leeds_united_fc,Leeds United FC,2,0
+2026-12-02,PREMIER,2026-27,aston_villa_fc,Aston Villa FC,everton_fc,Everton FC,2,1
+2026-12-02,PREMIER,2026-27,brentford_fc,Brentford FC,arsenal_fc,Arsenal FC,1,1
+2026-12-02,PREMIER,2026-27,newcastle_united_fc,Newcastle United FC,manchester_united_fc,Manchester United FC,2,1
+2026-12-02,PREMIER,2026-27,afc_bournemouth,AFC Bournemouth,brighton_hove_albion_fc,Brighton & Hove Albion FC,0,0
