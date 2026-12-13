@@ -3197,10 +3197,26 @@ date,competition_id,season,home_team_id,home_team_name,away_team_id,away_team_na
 2026-12-09,CHAMPIONS,2026-27,lask_linz,LASK Linz,fenerbahce_sk,Fenerbahçe SK,2,2
 2026-12-09,CHAMPIONS,2026-27,vfb_stuttgart,VfB Stuttgart,lille_osc,Lille OSC,0,1
 2026-12-09,LALIGA,2026-27,rayo_vallecano_de_madrid,Rayo Vallecano de Madrid,athletic_club,Athletic Club,0,5
+2026-12-11,LALIGA,2026-27,elche_cf,Elche CF,sevilla_fc,Sevilla FC,0,0
+2026-12-11,SERIEA,2026-27,udinese_calcio,Udinese Calcio,frosinone_calcio,Frosinone Calcio,2,3
 2026-12-12,LALIGA,2026-27,levante_ud,Levante UD,deportivo_alaves,Deportivo Alavés,3,3
 2026-12-12,LALIGA,2026-27,villarreal_cf,Villarreal CF,rayo_vallecano_de_madrid,Rayo Vallecano de Madrid,2,0
 2026-12-12,LALIGA,2026-27,malaga_cf,Málaga CF,fc_barcelona,FC Barcelona,0,6
+2026-12-12,LALIGA,2026-27,real_betis_balompie,Real Betis Balompié,real_racing_club_de_santander,Real Racing Club de Santander,1,1
 2026-12-12,PREMIER,2026-27,ipswich_town_fc,Ipswich Town FC,newcastle_united_fc,Newcastle United FC,0,3
 2026-12-12,PREMIER,2026-27,liverpool_fc,Liverpool FC,leeds_united_fc,Leeds United FC,0,0
 2026-12-12,PREMIER,2026-27,fulham_fc,Fulham FC,brentford_fc,Brentford FC,0,2
 2026-12-12,PREMIER,2026-27,manchester_city_fc,Manchester City FC,chelsea_fc,Chelsea FC,3,3
+2026-12-12,SERIEA,2026-27,cagliari_calcio,Cagliari Calcio,venezia_fc,Venezia FC,0,0
+2026-12-12,SERIEA,2026-27,us_lecce,US Lecce,us_sassuolo_calcio,US Sassuolo Calcio,0,1
+2026-12-12,SERIEA,2026-27,como_1907,Como 1907,bologna_fc_1909,Bologna FC 1909,2,1
+2026-12-13,LALIGA,2026-27,club_atletico_de_madrid,Club Atlético de Madrid,valencia_cf,Valencia CF,2,2
+2026-12-13,LALIGA,2026-27,rc_deportivo_la_coruna,RC Deportivo La Coruña,athletic_club,Athletic Club,1,1
+2026-12-13,LALIGA,2026-27,real_sociedad_de_futbol,Real Sociedad de Fútbol,getafe_cf,Getafe CF,2,0
+2026-12-13,PREMIER,2026-27,sunderland_afc,Sunderland AFC,nottingham_forest_fc,Nottingham Forest FC,2,2
+2026-12-13,PREMIER,2026-27,brighton_hove_albion_fc,Brighton & Hove Albion FC,everton_fc,Everton FC,2,1
+2026-12-13,PREMIER,2026-27,arsenal_fc,Arsenal FC,afc_bournemouth,AFC Bournemouth,4,1
+2026-12-13,PREMIER,2026-27,coventry_city_fc,Coventry City FC,aston_villa_fc,Aston Villa FC,0,6
+2026-12-13,SERIEA,2026-27,ss_lazio,SS Lazio,as_roma,AS Roma,2,1
+2026-12-13,SERIEA,2026-27,fc_internazionale_milano,FC Internazionale Milano,torino_fc,Torino FC,3,3
+2026-12-13,SERIEA,2026-27,parma_calcio_1913,Parma Calcio 1913,acf_fiorentina,ACF Fiorentina,1,0
