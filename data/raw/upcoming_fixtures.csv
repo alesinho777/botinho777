@@ -1,9 +1,4 @@
 kickoff_utc,competition_id,home_team_id,home_team_name,away_team_id,away_team_name
-2026-12-13T20:00:00Z,LALIGA,real_madrid_cf,Real Madrid CF,ca_osasuna,CA Osasuna
-2026-12-14T17:30:00Z,SERIEA,atalanta_bc,Atalanta BC,genoa_cfc,Genoa CFC
-2026-12-14T19:45:00Z,SERIEA,juventus_fc,Juventus FC,ac_monza,AC Monza
-2026-12-14T20:00:00Z,LALIGA,rcd_espanyol_de_barcelona,RCD Espanyol de Barcelona,rc_celta_de_vigo,RC Celta de Vigo
-2026-12-14T20:00:00Z,PREMIER,hull_city_afc,Hull City AFC,tottenham_hotspur_fc,Tottenham Hotspur FC
 2026-12-18T17:30:00Z,SERIEA,frosinone_calcio,Frosinone Calcio,ss_lazio,SS Lazio
 2026-12-18T19:45:00Z,SERIEA,us_lecce,US Lecce,fc_internazionale_milano,FC Internazionale Milano
 2026-12-19T12:30:00Z,PREMIER,brentford_fc,Brentford FC,newcastle_united_fc,Newcastle United FC
@@ -153,3 +148,4 @@ kickoff_utc,competition_id,home_team_id,home_team_name,away_team_id,away_team_na
 2027-01-17T00:00:00Z,SERIEA,atalanta_bc,Atalanta BC,as_roma,AS Roma
 2027-01-17T14:00:00Z,PREMIER,afc_bournemouth,AFC Bournemouth,ipswich_town_fc,Ipswich Town FC
 2027-01-17T16:30:00Z,PREMIER,tottenham_hotspur_fc,Tottenham Hotspur FC,leeds_united_fc,Leeds United FC
+2027-01-18T20:00:00Z,PREMIER,brentford_fc,Brentford FC,brighton_hove_albion_fc,Brighton & Hove Albion FC

@@ -3213,10 +3213,15 @@ date,competition_id,season,home_team_id,home_team_name,away_team_id,away_team_na
 2026-12-13,LALIGA,2026-27,club_atletico_de_madrid,Club Atlético de Madrid,valencia_cf,Valencia CF,2,2
 2026-12-13,LALIGA,2026-27,rc_deportivo_la_coruna,RC Deportivo La Coruña,athletic_club,Athletic Club,1,1
 2026-12-13,LALIGA,2026-27,real_sociedad_de_futbol,Real Sociedad de Fútbol,getafe_cf,Getafe CF,2,0
+2026-12-13,LALIGA,2026-27,real_madrid_cf,Real Madrid CF,ca_osasuna,CA Osasuna,5,0
 2026-12-13,PREMIER,2026-27,sunderland_afc,Sunderland AFC,nottingham_forest_fc,Nottingham Forest FC,2,2
 2026-12-13,PREMIER,2026-27,brighton_hove_albion_fc,Brighton & Hove Albion FC,everton_fc,Everton FC,2,1
 2026-12-13,PREMIER,2026-27,arsenal_fc,Arsenal FC,afc_bournemouth,AFC Bournemouth,4,1
 2026-12-13,PREMIER,2026-27,coventry_city_fc,Coventry City FC,aston_villa_fc,Aston Villa FC,0,6
+2026-12-13,PREMIER,2026-27,crystal_palace_fc,Crystal Palace FC,manchester_united_fc,Manchester United FC,2,1
 2026-12-13,SERIEA,2026-27,ss_lazio,SS Lazio,as_roma,AS Roma,2,1
 2026-12-13,SERIEA,2026-27,fc_internazionale_milano,FC Internazionale Milano,torino_fc,Torino FC,3,3
 2026-12-13,SERIEA,2026-27,parma_calcio_1913,Parma Calcio 1913,acf_fiorentina,ACF Fiorentina,1,0
+2026-12-13,SERIEA,2026-27,ssc_napoli,SSC Napoli,ac_milan,AC Milan,1,1
+2026-12-14,LALIGA,2026-27,rcd_espanyol_de_barcelona,RCD Espanyol de Barcelona,rc_celta_de_vigo,RC Celta de Vigo,1,1
+2026-12-14,PREMIER,2026-27,hull_city_afc,Hull City AFC,tottenham_hotspur_fc,Tottenham Hotspur FC,2,0
