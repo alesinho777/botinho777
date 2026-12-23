@@ -74,7 +74,6 @@ kickoff_utc,competition_id,home_team_id,home_team_name,away_team_id,away_team_na
 2027-01-09T14:00:00Z,SERIEA,ac_monza,AC Monza,frosinone_calcio,Frosinone Calcio
 2027-01-09T15:15:00Z,LALIGA,rc_deportivo_la_coruna,RC Deportivo La Coruña,rayo_vallecano_de_madrid,Rayo Vallecano de Madrid
 2027-01-09T17:00:00Z,SERIEA,as_roma,AS Roma,ac_milan,AC Milan
-2027-01-09T17:30:00Z,LALIGA,valencia_cf,Valencia CF,malaga_cf,Málaga CF
 2027-01-09T19:45:00Z,SERIEA,bologna_fc_1909,Bologna FC 1909,genoa_cfc,Genoa CFC
 2027-01-09T20:00:00Z,LALIGA,real_madrid_cf,Real Madrid CF,levante_ud,Levante UD
 2027-01-10T11:30:00Z,SERIEA,como_1907,Como 1907,ss_lazio,SS Lazio
@@ -82,6 +81,7 @@ kickoff_utc,competition_id,home_team_id,home_team_name,away_team_id,away_team_na
 2027-01-10T14:00:00Z,SERIEA,acf_fiorentina,ACF Fiorentina,us_lecce,US Lecce
 2027-01-10T14:00:00Z,SERIEA,parma_calcio_1913,Parma Calcio 1913,venezia_fc,Venezia FC
 2027-01-10T15:15:00Z,LALIGA,rcd_espanyol_de_barcelona,RCD Espanyol de Barcelona,real_betis_balompie,Real Betis Balompié
+2027-01-10T15:15:00Z,LALIGA,valencia_cf,Valencia CF,malaga_cf,Málaga CF
 2027-01-10T17:00:00Z,SERIEA,torino_fc,Torino FC,atalanta_bc,Atalanta BC
 2027-01-10T17:30:00Z,LALIGA,athletic_club,Athletic Club,villarreal_cf,Villarreal CF
 2027-01-10T19:45:00Z,SERIEA,fc_internazionale_milano,FC Internazionale Milano,juventus_fc,Juventus FC
@@ -167,3 +167,21 @@ kickoff_utc,competition_id,home_team_id,home_team_name,away_team_id,away_team_na
 2027-01-24T19:45:00Z,SERIEA,juventus_fc,Juventus FC,cagliari_calcio,Cagliari Calcio
 2027-01-25T19:45:00Z,SERIEA,ac_monza,AC Monza,ss_lazio,SS Lazio
 2027-01-25T20:00:00Z,PREMIER,leeds_united_fc,Leeds United FC,chelsea_fc,Chelsea FC
+2027-01-27T20:00:00Z,CHAMPIONS,fk_shakhtar_donetsk,FK Shakhtar Donetsk,real_madrid_cf,Real Madrid CF
+2027-01-27T20:00:00Z,CHAMPIONS,manchester_city_fc,Manchester City FC,sporting_clube_de_portugal,Sporting Clube de Portugal
+2027-01-27T20:00:00Z,CHAMPIONS,sk_slovan_bratislava,ŠK Slovan Bratislava,fc_internazionale_milano,FC Internazionale Milano
+2027-01-27T20:00:00Z,CHAMPIONS,fc_barcelona,FC Barcelona,como_1907,Como 1907
+2027-01-27T20:00:00Z,CHAMPIONS,club_atletico_de_madrid,Club Atlético de Madrid,fenerbahce_sk,Fenerbahçe SK
+2027-01-27T20:00:00Z,CHAMPIONS,paris_saint_germain_fc,Paris Saint-Germain FC,galatasaray_sk,Galatasaray SK
+2027-01-27T20:00:00Z,CHAMPIONS,liverpool_fc,Liverpool FC,racing_club_de_lens,Racing Club de Lens
+2027-01-27T20:00:00Z,CHAMPIONS,arsenal_fc,Arsenal FC,sabah_fk,Sabah FK
+2027-01-27T20:00:00Z,CHAMPIONS,fc_bayern_munchen,FC Bayern München,real_betis_balompie,Real Betis Balompié
+2027-01-27T20:00:00Z,CHAMPIONS,club_brugge_kv,Club Brugge KV,fk_bod_glimt,FK Bodø/Glimt
+2027-01-27T20:00:00Z,CHAMPIONS,borussia_dortmund,Borussia Dortmund,pae_aek,PAE AEK
+2027-01-27T20:00:00Z,CHAMPIONS,sk_slavia_praha,SK Slavia Praha,aston_villa_fc,Aston Villa FC
+2027-01-27T20:00:00Z,CHAMPIONS,as_roma,AS Roma,lille_osc,Lille OSC
+2027-01-27T20:00:00Z,CHAMPIONS,lask_linz,LASK Linz,fc_porto,FC Porto
+2027-01-27T20:00:00Z,CHAMPIONS,villarreal_cf,Villarreal CF,manchester_united_fc,Manchester United FC
+2027-01-27T20:00:00Z,CHAMPIONS,psv,PSV,vfb_stuttgart,VfB Stuttgart
+2027-01-27T20:00:00Z,CHAMPIONS,feyenoord_rotterdam,Feyenoord Rotterdam,rb_leipzig,RB Leipzig
+2027-01-27T20:00:00Z,CHAMPIONS,ssc_napoli,SSC Napoli,viking_fk,Viking FK
