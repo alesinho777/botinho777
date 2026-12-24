@@ -139,7 +139,7 @@ kickoff_utc,competition_id,home_team_id,home_team_name,away_team_id,away_team_na
 2027-01-20T20:00:00Z,CHAMPIONS,rb_leipzig,RB Leipzig,fk_shakhtar_donetsk,FK Shakhtar Donetsk
 2027-01-22T19:45:00Z,SERIEA,bologna_fc_1909,Bologna FC 1909,atalanta_bc,Atalanta BC
 2027-01-23T14:00:00Z,SERIEA,us_lecce,US Lecce,torino_fc,Torino FC
-2027-01-23T14:00:00Z,SERIEA,genoa_cfc,Genoa CFC,parma_calcio_1913,Parma Calcio 1913
+2027-01-23T14:00:00Z,SERIEA,acf_fiorentina,ACF Fiorentina,us_sassuolo_calcio,US Sassuolo Calcio
 2027-01-23T15:00:00Z,PREMIER,ipswich_town_fc,Ipswich Town FC,hull_city_afc,Hull City AFC
 2027-01-23T15:00:00Z,PREMIER,fulham_fc,Fulham FC,aston_villa_fc,Aston Villa FC
 2027-01-23T17:00:00Z,SERIEA,fc_internazionale_milano,FC Internazionale Milano,venezia_fc,Venezia FC
@@ -156,7 +156,7 @@ kickoff_utc,competition_id,home_team_id,home_team_name,away_team_id,away_team_na
 2027-01-24T00:00:00Z,LALIGA,athletic_club,Athletic Club,levante_ud,Levante UD
 2027-01-24T00:00:00Z,LALIGA,rcd_espanyol_de_barcelona,RCD Espanyol de Barcelona,villarreal_cf,Villarreal CF
 2027-01-24T00:00:00Z,LALIGA,rc_deportivo_la_coruna,RC Deportivo La Coruña,club_atletico_de_madrid,Club Atlético de Madrid
-2027-01-24T11:30:00Z,SERIEA,acf_fiorentina,ACF Fiorentina,us_sassuolo_calcio,US Sassuolo Calcio
+2027-01-24T11:30:00Z,SERIEA,genoa_cfc,Genoa CFC,parma_calcio_1913,Parma Calcio 1913
 2027-01-24T14:00:00Z,PREMIER,everton_fc,Everton FC,brentford_fc,Brentford FC
 2027-01-24T14:00:00Z,PREMIER,sunderland_afc,Sunderland AFC,coventry_city_fc,Coventry City FC
 2027-01-24T14:00:00Z,PREMIER,nottingham_forest_fc,Nottingham Forest FC,afc_bournemouth,AFC Bournemouth
