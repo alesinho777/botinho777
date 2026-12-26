@@ -185,3 +185,27 @@ kickoff_utc,competition_id,home_team_id,home_team_name,away_team_id,away_team_na
 2027-01-27T20:00:00Z,CHAMPIONS,psv,PSV,vfb_stuttgart,VfB Stuttgart
 2027-01-27T20:00:00Z,CHAMPIONS,feyenoord_rotterdam,Feyenoord Rotterdam,rb_leipzig,RB Leipzig
 2027-01-27T20:00:00Z,CHAMPIONS,ssc_napoli,SSC Napoli,viking_fk,Viking FK
+2027-01-30T12:30:00Z,PREMIER,liverpool_fc,Liverpool FC,everton_fc,Everton FC
+2027-01-30T15:00:00Z,PREMIER,newcastle_united_fc,Newcastle United FC,brighton_hove_albion_fc,Brighton & Hove Albion FC
+2027-01-30T15:00:00Z,PREMIER,aston_villa_fc,Aston Villa FC,ipswich_town_fc,Ipswich Town FC
+2027-01-30T17:30:00Z,PREMIER,chelsea_fc,Chelsea FC,nottingham_forest_fc,Nottingham Forest FC
+2027-01-31T00:00:00Z,LALIGA,real_betis_balompie,Real Betis Balompié,elche_cf,Elche CF
+2027-01-31T00:00:00Z,LALIGA,rayo_vallecano_de_madrid,Rayo Vallecano de Madrid,real_madrid_cf,Real Madrid CF
+2027-01-31T00:00:00Z,LALIGA,club_atletico_de_madrid,Club Atlético de Madrid,rcd_espanyol_de_barcelona,RCD Espanyol de Barcelona
+2027-01-31T00:00:00Z,LALIGA,rc_celta_de_vigo,RC Celta de Vigo,getafe_cf,Getafe CF
+2027-01-31T00:00:00Z,LALIGA,villarreal_cf,Villarreal CF,real_racing_club_de_santander,Real Racing Club de Santander
+2027-01-31T00:00:00Z,LALIGA,levante_ud,Levante UD,real_sociedad_de_futbol,Real Sociedad de Fútbol
+2027-01-31T00:00:00Z,LALIGA,fc_barcelona,FC Barcelona,valencia_cf,Valencia CF
+2027-01-31T00:00:00Z,LALIGA,sevilla_fc,Sevilla FC,athletic_club,Athletic Club
+2027-01-31T00:00:00Z,LALIGA,ca_osasuna,CA Osasuna,rc_deportivo_la_coruna,RC Deportivo La Coruña
+2027-01-31T00:00:00Z,LALIGA,malaga_cf,Málaga CF,deportivo_alaves,Deportivo Alavés
+2027-01-31T00:00:00Z,SERIEA,ac_milan,AC Milan,juventus_fc,Juventus FC
+2027-01-31T00:00:00Z,SERIEA,ac_monza,AC Monza,as_roma,AS Roma
+2027-01-31T00:00:00Z,SERIEA,torino_fc,Torino FC,frosinone_calcio,Frosinone Calcio
+2027-01-31T00:00:00Z,SERIEA,udinese_calcio,Udinese Calcio,bologna_fc_1909,Bologna FC 1909
+2027-01-31T00:00:00Z,SERIEA,us_sassuolo_calcio,US Sassuolo Calcio,como_1907,Como 1907
+2027-01-31T00:00:00Z,SERIEA,genoa_cfc,Genoa CFC,us_lecce,US Lecce
+2027-01-31T00:00:00Z,SERIEA,cagliari_calcio,Cagliari Calcio,parma_calcio_1913,Parma Calcio 1913
+2027-01-31T00:00:00Z,SERIEA,atalanta_bc,Atalanta BC,acf_fiorentina,ACF Fiorentina
+2027-01-31T00:00:00Z,SERIEA,ss_lazio,SS Lazio,venezia_fc,Venezia FC
+2027-01-31T00:00:00Z,SERIEA,ssc_napoli,SSC Napoli,fc_internazionale_milano,FC Internazionale Milano
