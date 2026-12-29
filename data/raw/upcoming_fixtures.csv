@@ -1,7 +1,4 @@
 kickoff_utc,competition_id,home_team_id,home_team_name,away_team_id,away_team_name
-2026-12-27T14:00:00Z,PREMIER,coventry_city_fc,Coventry City FC,chelsea_fc,Chelsea FC
-2026-12-27T16:30:00Z,PREMIER,manchester_united_fc,Manchester United FC,nottingham_forest_fc,Nottingham Forest FC
-2026-12-27T19:00:00Z,PREMIER,crystal_palace_fc,Crystal Palace FC,arsenal_fc,Arsenal FC
 2026-12-29T19:30:00Z,PREMIER,hull_city_afc,Hull City AFC,leeds_united_fc,Leeds United FC
 2026-12-29T19:30:00Z,PREMIER,tottenham_hotspur_fc,Tottenham Hotspur FC,brighton_hove_albion_fc,Brighton & Hove Albion FC
 2026-12-29T20:15:00Z,PREMIER,everton_fc,Everton FC,manchester_city_fc,Manchester City FC
@@ -207,3 +204,4 @@ kickoff_utc,competition_id,home_team_id,home_team_name,away_team_id,away_team_na
 2027-01-31T14:00:00Z,PREMIER,coventry_city_fc,Coventry City FC,leeds_united_fc,Leeds United FC
 2027-01-31T14:00:00Z,PREMIER,afc_bournemouth,AFC Bournemouth,fulham_fc,Fulham FC
 2027-01-31T16:30:00Z,PREMIER,manchester_city_fc,Manchester City FC,arsenal_fc,Arsenal FC
+2027-02-01T20:00:00Z,PREMIER,brentford_fc,Brentford FC,manchester_united_fc,Manchester United FC
